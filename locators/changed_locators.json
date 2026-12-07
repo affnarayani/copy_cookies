@@ -1,1 +1,10 @@
-{}
+{
+  "chatgpt.chatgpt_continue_button_after_code": {
+    "platform": "chatgpt",
+    "locator_name": "chatgpt_continue_button_after_code",
+    "broken_locator": "page.get_by_role(\"button\", name=\"Continue\")",
+    "suggested_locator": "page.get_by_role(\"button\", name=\"Submit code\")",
+    "timestamp": "2026-12-07T12:50:27.972598Z",
+    "reason": "Gemini Vision fallback succeeded where standard locator failed"
+  }
+}
