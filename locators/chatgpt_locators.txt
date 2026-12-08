@@ -29,6 +29,7 @@ chatgpt_resend_email_button = page.locator("button[value='resend']") ::
 chatgpt_verification_code_input = page.locator("xpath=/html[1]/body[1]/div[1]/div[1]/fieldset[1]/form[1]/div[1]/div[1]/div[1]/div[1]/label[1]/div[1]") ::
 chatgpt_verification_code_input = page.get_by_label("Code") ::
 chatgpt_continue_button_after_code = page.get_by_role("button", name="Continue") ::
+chatgpt_continue_button_after_code = page.get_by_role("button", name="Submit code") ::
 chatgpt_account_block_error = page.get_by_role("button", name="Try again") ::
 chatgpt_account_block_error = page.get_by_role("button", name="Continue") ::
 chatgpt_account_block_error = page.locator("[data-testid='error-banner']") ::

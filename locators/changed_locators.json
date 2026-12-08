@@ -1,10 +1,10 @@
 {
-  "chatgpt.chatgpt_continue_button_after_code": {
+  "chatgpt.chatgpt_verification_code_input": {
     "platform": "chatgpt",
-    "locator_name": "chatgpt_continue_button_after_code",
-    "broken_locator": "page.get_by_role(\"button\", name=\"Continue\")",
-    "suggested_locator": "page.get_by_role(\"button\", name=\"Submit code\")",
-    "timestamp": "2026-12-07T12:50:27.972598Z",
+    "locator_name": "chatgpt_verification_code_input",
+    "broken_locator": "page.locator(\"xpath=/html[1]/body[1]/div[1]/div[1]/fieldset[1]/form[1]/div[1]/div[1]/div[1]/div[1]/label[1]/div[1]\")",
+    "suggested_locator": "page.get_by_role(\"button\", name=\"Continue\")",
+    "timestamp": "2026-12-08T14:02:07.210437Z",
     "reason": "Gemini Vision fallback succeeded where standard locator failed"
   }
 }
